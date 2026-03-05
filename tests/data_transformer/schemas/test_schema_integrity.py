@@ -51,10 +51,11 @@ def test_schema_general_integrity(schema_class):
     assert schema.column_names, f"{schema_class.__name__} has no defined columns."
 
     # 2. All columns must have a valid transformation type (from the Enum)
+    valid_type_values = {t.value for t in TransformationType}
     for col in schema.column_names:
         col_type = schema.get_type(col)
         assert (
-            isinstance(col_type, TransformationType) or col_type in TransformationType
+            isinstance(col_type, TransformationType) or col_type in valid_type_values
         ), f"The column '{col}' in schema {schema_class.__name__} has an invalid type: {col_type}"
 
         # 3. All columns must have a filled description

@@ -57,6 +57,18 @@ class ReportsPrudentialConglomerates(StrEnum):
     INCOME_STATEMENT = 'Demonstração de Resultado'
     CAPITAL_INFORMATION = 'Informações de Capital'
     SEGMENTATION = 'Segmentação'
+    PORTFOLIO_INDIVIDUALS_TYPE_MATURITY = 'Carteira de crédito ativa Pessoa Física - modalidade e prazo de vencimento'
+    PORTFOLIO_LEGAL_PERSON_TYPE_MATURITY = (
+        'Carteira de crédito ativa Pessoa Jurídica - modalidade e prazo de vencimento'
+    )
+    PORTFOLIO_LEGAL_PERSON_ECONOMIC_ACTIVITY = (
+        'Carteira de crédito ativa Pessoa Jurídica - por atividade econômica (CNAE)'
+    )
+    PORTFOLIO_LEGAL_PERSON_BUSINESS_SIZE = 'Carteira de crédito ativa Pessoa Jurídica - por porte do tomador'
+    PORTFOLIO_NUMBER_CLIENTS_OPERATIONS = 'Carteira de crédito ativa - quantidade de clientes e de operações'
+    PORTFOLIO_RISK_LEVEL = 'Carteira de crédito ativa - por nível de risco da operação'
+    PORTFOLIO_INDEXER = 'Carteira de crédito ativa - por indexador'
+    PORTFOLIO_GEOGRAPHIC_REGION = 'Carteira de crédito ativa - por região geográfica'
 
 
 class ReportsFinancialConglomerates(StrEnum):
